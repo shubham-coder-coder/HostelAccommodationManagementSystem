@@ -1,0 +1,9 @@
+; Copy this file to database.ini, then update it for your local MySQL setup.
+; Do not commit database.ini because it contains credentials.
+[mysql]
+host=127.0.0.1
+port=3306
+database=hostel_accommodation_db
+username=hostel_project_app
+; Set your password below (leave empty in this template):
+password=

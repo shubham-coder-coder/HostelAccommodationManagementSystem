@@ -1,0 +1,8 @@
+Test ID,Scenario,Expected result,Status
+BR20-01,Create a backup with valid MySQL credentials,Non-empty timestamped SQL file and SHA-256 sidecar are created,Not run
+BR20-02,Verify backup with matching sidecar,Verifier reports SHA-256 match and basic checks pass,Not run
+BR20-03,Modify one byte in a copy of the SQL file,Verifier rejects SHA-256 mismatch,Not run
+BR20-04,Verify empty file,Verifier rejects the file,Not run
+BR20-05,Verify a text file that is not a dump,Verifier rejects the file as not resembling a standard dump,Not run
+BR20-06,Verify a valid dump without sidecar,Verifier warns that prior integrity cannot be confirmed,Not run
+BR20-07,Restore a verified backup to a disposable test schema/server,Restore succeeds and expected tables/data are checked,Not run

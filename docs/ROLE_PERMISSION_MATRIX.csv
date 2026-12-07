@@ -1,0 +1,17 @@
+Feature,ADMIN,STAFF,Notes
+Sign in,Yes,Yes,Only active users
+View students,Yes,Yes,Restrict personal data as appropriate
+Create or edit students,Yes,Yes,Validate inputs
+Delete students,Yes,No,Require confirmation and preserve referential integrity
+View rooms,Yes,Yes,Read access
+Create or edit rooms,Yes,Yes,Prevent capacity below current occupancy
+Delete rooms,Yes,No,Reject if active allocations exist
+Manage allocations,Yes,Yes,Prevent duplicate active allocations and overcapacity
+View payments,Yes,Yes,Limit access to payment details as required
+Record payment,Yes,Yes,Use transaction and duplicate-reference checks
+Change payment status or issue refund,Yes,No,Require reason and audit entry
+View fee ledger and reports,Yes,Yes,Apply approved data-access rules
+Export reports,Yes,Yes,Log sensitive exports if required
+Manage users and roles,Yes,No,Admin only
+Backup or restore database,Yes,No,Restore is destructive and must be controlled
+Change application/database settings,Yes,No,Do not expose database passwords in UI logs

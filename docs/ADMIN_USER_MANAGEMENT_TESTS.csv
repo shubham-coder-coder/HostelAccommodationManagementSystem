@@ -1,0 +1,10 @@
+Test ID,Scenario,Expected result,Status
+USER-001,Sign in as ADMIN,Manage users button is visible,Not run
+USER-002,Sign in as STAFF,Manage users button is not visible,Not run
+USER-003,Create STAFF with valid username and 12+ character password,Account is listed and can sign in,Not run
+USER-004,Create account with short password,Creation is rejected,Not run
+USER-005,Create duplicate username,Clear error shown; existing account unchanged,Not run
+USER-006,Change selected account role,Role updates in list and on next sign-in,Not run
+USER-007,Deactivate another account,Account can no longer sign in,Not run
+USER-008,Attempt to deactivate current account,Action is denied,Not run
+USER-009,Incorrect database permissions,Action shows error without crashing,Not run

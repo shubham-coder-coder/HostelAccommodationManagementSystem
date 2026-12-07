@@ -1,0 +1,13 @@
+Test ID,Scenario,Expected result,Result,Notes
+AUD-001,Create payment,Payment and CREATED audit event commit together,,
+AUD-002,Change payment status,Old/new status and actor recorded,,
+AUD-003,Status update fails,No audit event is committed,,
+AUD-004,Audit insert fails,Payment mutation rolls back,,
+AUD-005,Sensitive change with empty reason,Operation denied,,
+AUD-006,No authenticated actor,Protected mutation denied,,
+AUD-007,Staff attempts restricted status change,Denied with no payment mutation,,
+AUD-008,Refund or void,Event type and reason recorded,,
+AUD-009,Read audit history,Events ordered by time and not editable by staff,,
+AUD-010,Repeated request,No accidental duplicate mutation/audit event,,
+AUD-011,Audit payload,No password or database credentials present,,
+AUD-012,Attempt to delete audit history as staff,Denied,,

@@ -1,0 +1,9 @@
+Test ID,Scenario,Expected result,Status
+AUD-001,Run additive SQL,app_user_audit_log table exists,Not run
+AUD-002,Create account as ADMIN,CREATE_ACCOUNT event appears,Not run
+AUD-003,Change account role,CHANGE_ROLE event appears,Not run
+AUD-004,Reset account password,RESET_PASSWORD event appears with no password or hash,Not run
+AUD-005,Toggle another account active state,TOGGLE_ACTIVE event appears,Not run
+AUD-006,Open View admin audit,Latest entries show actor/action/target/time,Not run
+AUD-007,Audit table missing,Mutation may succeed and warning explains audit insert failed,Not run
+AUD-008,Staff attempts user management,Access remains unavailable,Not run

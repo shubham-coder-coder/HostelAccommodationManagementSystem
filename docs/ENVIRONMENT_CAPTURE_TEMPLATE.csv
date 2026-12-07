@@ -1,0 +1,14 @@
+Field,Value,Notes
+Windows version,,Use winver; omit device/user identifiers
+Qt version and kit,,e.g. Qt 6.x MSVC 64-bit
+Compiler version,,Record compiler toolchain
+CMake version,,Record cmake --version
+MySQL server version,,Do not include credentials
+Connector/C++ version and path,,Path may be redacted if needed
+CMake configure result,,Paste relevant error summary only
+Build result,,Paste relevant error summary only
+Application startup result,,Record exact error text
+Database connection result,,Never include password or full config file
+Test date,,Local date
+Tester/reviewer,,Optional
+Known blockers,,Remove secrets and personal data

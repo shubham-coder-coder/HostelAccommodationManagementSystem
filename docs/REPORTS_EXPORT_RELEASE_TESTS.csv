@@ -1,0 +1,15 @@
+Test ID,Area,Scenario,Expected result,Status,Notes
+RPT-001,Reports,Refresh with all expected tables present,Each metric is populated from the connected database,NOT RUN,Run after full project build
+RPT-002,Reports,Refresh with optional complaints table absent,Error is visible and report is not treated as authoritative,NOT RUN,Use disposable schema copy
+RPT-003,Reports,Refresh with optional visitor table absent,Error is visible and report is not treated as authoritative,NOT RUN,Use disposable schema copy
+RPT-004,Payments,Rows have PAID and COMPLETED statuses,Both labels contribute to completed/paid summary,NOT RUN,Confirm business mapping
+RPT-005,Payments,Rows have PENDING and UNPAID statuses,Both labels contribute to pending/unpaid summary,NOT RUN,Confirm business mapping
+RPT-006,Payments,Rows have FAILED or REFUNDED statuses,Those rows are excluded from paid and pending summaries,NOT RUN,Review if local status vocabulary differs
+RPT-007,Occupancy,Compare stored occupied_beds with active allocations,Discrepancies are recorded and corrected only through approved workflow,NOT RUN,No automatic repair implied
+RPT-008,Report CSV,Export after refreshing dashboard,CSV opens with Metric/Value/Details columns,NOT RUN,Use a temporary output path
+RPT-009,Table CSV,Search a table then press Ctrl+E,Only visible rows and visible columns are exported,NOT RUN,Clear search and compare counts
+RPT-010,CSV safety,Data begins with =, +, - or @,Exported cell is neutralized against spreadsheet formula interpretation,NOT RUN,Inspect raw CSV and spreadsheet behavior
+RPT-011,CSV formatting,Fields contain commas quotes or line breaks,CSV fields remain correctly quoted,NOT RUN,Use test records only
+RPT-012,Permissions,Non-admin uses administrative screens,Role restrictions remain enforced,NOT RUN,Full auth regression
+RPT-013,Backup,Back up and verify a disposable database dump,Dump and checksum verify without errors,NOT RUN,Keep SQL and SHA-256 sidecar together
+RPT-014,Recovery,Restore dump into a separate test schema,Restored schema can be inspected without touching live data,NOT RUN,Never test restore over production

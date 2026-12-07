@@ -1,0 +1,7 @@
+Test ID,Scenario,Expected result,Status
+AUDIT-CSV-001,Open audit window with audit table available,Latest audit rows are displayed,Not run
+AUDIT-CSV-002,Export audit CSV to writable location,CSV file is created with headers and rows,Not run
+AUDIT-CSV-003,Audit detail contains comma or quotation mark,CSV quoting remains valid,Not run
+AUDIT-CSV-004,Cancel save dialog,No file is created and app remains usable,Not run
+AUDIT-CSV-005,Choose an unwritable path,Clear export failure message appears,Not run
+AUDIT-CSV-006,More than 500 audit records exist,Export includes the latest 500 loaded records,Not run

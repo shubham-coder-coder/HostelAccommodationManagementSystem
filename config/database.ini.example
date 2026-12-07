@@ -1,0 +1,8 @@
+; Copy this file to config/database.ini and set your own local MySQL credentials.
+; Never commit or share database.ini.
+[mysql]
+host=127.0.0.1
+port=3306
+database=hostel_accommodation_db
+username=YOUR_MYSQL_APP_USER
+password=CHANGE_ME

@@ -1,0 +1,11 @@
+# Copy the safe example config beside the executable only if no local config exists.
+if(NOT DEFINED DEST_DIR OR NOT DEFINED EXAMPLE_FILE)
+    message(FATAL_ERROR "DEST_DIR and EXAMPLE_FILE are required")
+endif()
+file(MAKE_DIRECTORY "${DEST_DIR}/config")
+if(NOT EXISTS "${DEST_DIR}/config/database.ini")
+    configure_file("${EXAMPLE_FILE}" "${DEST_DIR}/config/database.ini" COPYONLY)
+    message(STATUS "Created example config at ${DEST_DIR}/config/database.ini; edit it with local credentials")
+else()
+    message(STATUS "Keeping existing local database config in build output")
+endif()

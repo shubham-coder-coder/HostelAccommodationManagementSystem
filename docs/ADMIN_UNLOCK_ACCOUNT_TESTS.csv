@@ -1,0 +1,7 @@
+Test ID,Scenario,Expected result,Status
+UNLOCK-001,No account selected,User is prompted to select an account,Not run
+UNLOCK-002,Cancel confirmation,No account changes,Not run
+UNLOCK-003,Confirm unlock,Failed-login count resets and lockout clears,Not run
+UNLOCK-004,Unlock inactive account,Account remains inactive,Not run
+UNLOCK-005,Successful unlock,UNLOCK_ACCOUNT audit event is recorded,Not run
+UNLOCK-006,Database update fails,Error is shown and no success is claimed,Not run

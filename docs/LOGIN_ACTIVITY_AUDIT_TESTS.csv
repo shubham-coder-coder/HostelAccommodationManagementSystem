@@ -1,0 +1,7 @@
+Test ID,Scenario,Expected result,Status
+LOGIN-AUDIT-001,Successful login,Success event recorded,Not run
+LOGIN-AUDIT-002,Incorrect password,INVALID_PASSWORD event recorded,Not run
+LOGIN-AUDIT-003,Unknown username,UNKNOWN_USERNAME event recorded,Not run
+LOGIN-AUDIT-004,Inactive account,ACCOUNT_INACTIVE event recorded,Not run
+LOGIN-AUDIT-005,Locked account,ACCOUNT_LOCKED event recorded,Not run
+LOGIN-AUDIT-006,Audit table missing,Authentication is not blocked by audit insert failure,Not run

@@ -1,0 +1,11 @@
+Capability,Admin,Warden/Teacher/Staff,Student
+Open shared administrative console,ALLOW,ALLOW,DENY
+Create edit delete student records,ALLOW,ALLOW,DENY
+Manage rooms,ALLOW,ALLOW,DENY
+Allocate and vacate rooms,ALLOW,ALLOW,DENY
+Record payments and update status,ALLOW,ALLOW,DENY
+Resolve complaints and review leave,ALLOW,ALLOW,DENY
+Manage application accounts,ALLOW,DENY,DENY
+Import student CSV,ALLOW,DENY,DENY
+Database backup and restore,ALLOW,DENY,DENY
+Student-scoped portal,NOT_APPLICABLE,NOT_APPLICABLE,NOT_IMPLEMENTED

@@ -1,0 +1,7 @@
+Test ID,Scenario,Expected result,Status
+USER-SEARCH-001,Search exact username,Matching row remains visible,Not run
+USER-SEARCH-002,Search partial username with different case,Case-insensitive match appears,Not run
+USER-SEARCH-003,Search ADMIN or STAFF,Rows matching role appear,Not run
+USER-SEARCH-004,Search Yes or No,Rows matching active status appear,Not run
+USER-SEARCH-005,Clear search,All loaded rows reappear,Not run
+USER-SEARCH-006,Refresh after filtering,Loaded rows and filtering still work,Not run

@@ -1,0 +1,13 @@
+Test ID,Scenario,Expected result,Result,Notes
+BKP-001,Backup command succeeds,Backup file exists and is non-empty,,
+BKP-002,Backup command fails,Script reports failure and does not claim success,,
+BKP-003,Restore into empty test schema,Restore completes without errors,,
+BKP-004,Restore target validation,Live schema cannot be accidentally selected for routine restore test,,
+BKP-005,Core table row counts,Counts match backup source snapshot,,
+BKP-006,Financial totals,Sample payment/fee totals reconcile,,
+BKP-007,Unicode data,Names and notes remain intact,,
+BKP-008,Missing client utility,Clear actionable error is shown,,
+BKP-009,Credentials,No password is printed or stored in project files,,
+BKP-010,Application smoke test,Restored test schema supports representative reads,,
+BKP-011,Backup retention,Old backups follow approved retention policy,,
+BKP-012,Restore failure,Failure is recorded and live database remains unchanged,,
