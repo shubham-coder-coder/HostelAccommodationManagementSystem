@@ -1,0 +1,40 @@
+# Local credentials/configuration
+config/database.ini
+.env
+
+# CMake build directories and generated files
+/build/
+/cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Qt / IDE
+*.user
+*.user.*
+*.qtc.user
+.DS_Store
+Thumbs.db
+
+# Compiled outputs
+*.obj
+*.o
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.exe
+
+# Local database backups can contain sensitive personal records
+/database-backups/
+*.sql.sha256
+
+# This script drops existing tables; keep it out of the public source archive.
+/database/rebuild_schema_clean.sql
+
+bin/database.ini
+out/
+build/
+CMakeUserPresets.json
